@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JsonSnap Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #0b1220;
+        --panel: #121a28;
+        --panel-2: #182234;
+        --border: #27344a;
+        --text: #e8eef7;
+        --muted: #9db0c8;
+        --accent: #77c4ff;
+        --accent-2: #8ce1a8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background:
+          radial-gradient(circle at top, #18263d 0%, var(--bg) 42%),
+          var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+
+      .page {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+
+      .hero {
+        padding: 28px;
+        border: 1px solid rgba(119, 196, 255, 0.18);
+        border-radius: 24px;
+        background: linear-gradient(180deg, rgba(18, 26, 40, 0.96), rgba(12, 18, 29, 0.98));
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        margin-bottom: 12px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(119, 196, 255, 0.22);
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(30px, 4vw, 42px);
+        line-height: 1.1;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        max-width: 58ch;
+      }
+
+      .meta {
+        margin-top: 20px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .grid {
+        display: grid;
+        gap: 18px;
+        margin-top: 24px;
+      }
+
+      .card,
+      section {
+        padding: 22px 24px;
+        border-radius: 20px;
+        border: 1px solid var(--border);
+        background: linear-gradient(180deg, rgba(18, 26, 40, 0.92), rgba(14, 21, 33, 0.94));
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 22px;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      .summary-list {
+        list-style: none;
+        padding: 0;
+        display: grid;
+        gap: 10px;
+      }
+
+      .summary-list li {
+        padding: 12px 14px;
+        border-radius: 14px;
+        background: var(--panel-2);
+        border: 1px solid rgba(119, 196, 255, 0.08);
+      }
+
+      .good {
+        color: var(--accent-2);
+        font-weight: 700;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      code {
+        padding: 2px 6px;
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.06);
+        font-family: Consolas, "Cascadia Code", monospace;
+        font-size: 0.95em;
+      }
+
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div class="eyebrow">JsonSnap</div>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          JsonSnap is a local-only browser extension. It processes user-selected webpage content inside the browser and does not transmit extracted data to any external server.
+        </p>
+        <div class="meta">Effective date: May 14, 2026</div>
+      </header>
+
+      <div class="grid">
+        <section>
+          <h2>Summary</h2>
+          <ul class="summary-list">
+            <li><span class="good">Local only:</span> JsonSnap processes selected page content locally in the browser.</li>
+            <li><span class="good">No network requests:</span> the extension does not upload extracted content or usage data.</li>
+            <li><span class="good">No analytics:</span> JsonSnap does not track users, browsing history, or interactions for analytics.</li>
+            <li><span class="good">Optional local history:</span> if enabled by the user, the last 20 extractions are stored only in <code>chrome.storage.local</code> on the same device.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Data Processing</h2>
+          <p>
+            JsonSnap processes only the webpage content that the user explicitly chooses to extract. This may include a table, JSON block, list, text selection, or DOM section.
+          </p>
+          <p>
+            All extraction, parsing, formatting, and rendering happen inside the browser extension runtime, including the content script, service worker, and side panel.
+          </p>
+          <p>
+            JsonSnap does not send extracted data, page content, or user interaction data to any remote server.
+          </p>
+        </section>
+
+        <section>
+          <h2>What JsonSnap Does Not Do</h2>
+          <ul>
+            <li>Does not collect analytics or telemetry.</li>
+            <li>Does not track browsing history or visited websites.</li>
+            <li>Does not use cookies, fingerprinting, or advertising identifiers.</li>
+            <li>Does not load remote code, external scripts, or third-party SDKs.</li>
+            <li>Does not sell, share, or transfer user data to third parties.</li>
+            <li>Does not use user data for advertising, profiling, or creditworthiness decisions.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>When Page Content Is Accessed</h2>
+          <p>JsonSnap accesses page content only when the user explicitly triggers an action, such as:</p>
+          <ul>
+            <li>Clicking <strong>Pick Element</strong> and selecting a page element.</li>
+            <li>Selecting text on a page and using the context menu command to extract it.</li>
+          </ul>
+          <p class="muted">
+            JsonSnap does not scan pages automatically in the background and does not collect content unless the user starts an extraction.
+          </p>
+        </section>
+
+        <section>
+          <h2>Local Storage</h2>
+          <p>
+            By default, extracted results are not permanently stored. They exist only in the current side panel session unless the user enables optional history.
+          </p>
+          <p>
+            If the user enables extraction history, JsonSnap stores up to 20 recent extraction results in <code>chrome.storage.local</code>. This storage remains on the user’s device and is never transmitted by the extension.
+          </p>
+          <p>
+            Users can disable history at any time and can clear individual or all saved entries from within the extension.
+          </p>
+        </section>
+
+        <section>
+          <h2>Permissions and Purpose</h2>
+          <ul>
+            <li><code>activeTab</code>: used to start or stop the element picker in the active tab.</li>
+            <li><code>sidePanel</code>: used to display extraction results in the Chrome side panel.</li>
+            <li><code>contextMenus</code>: used to add extraction commands to the browser context menu.</li>
+            <li><code>storage</code>: used to save user preferences and optional local history.</li>
+            <li><code>&lt;all_urls&gt;</code> host access: used so the picker can operate on pages the user chooses to inspect.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>
+            For privacy or support questions, update this section with your public support or repository URL before publishing.
+          </p>
+          <p>
+            Example:
+            <a href="https://github.com/oeljeklaus-you/jsonsnap/issues">https://github.com/oeljeklaus-you/jsonsnap/issues</a>
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
